@@ -1,201 +1,248 @@
-# ESS Portal (Employee Self-Service Portal)
+# ESS Portal
 
-A full-stack Employee Self-Service (ESS) Portal developed as an internship project. The application enables Employees, HR, and Administrators to manage daily HR operations through a secure and user-friendly web interface.
+A modern Employee Self-Service (ESS) Portal designed to simplify HR operations by providing employees, HR personnel, and administrators with a centralized platform to manage attendance, leave requests, payroll, performance tracking, training, and notifications.
 
 ---
 
 ## Overview
 
-ESS Portal is designed to simplify employee management by providing separate dashboards and functionalities for Employees, HR, and Administrators. The application includes attendance tracking, leave management, payroll, performance evaluation, training management, and notifications.
+The Employee Self-Service (ESS) Portal is a full-stack web application that streamlines organizational HR processes. It enables employees to access and manage their personal information while allowing HR and administrators to efficiently monitor workforce activities.
+
+The system provides secure authentication, role-based access control, attendance management, leave approval workflows, payroll management, employee performance tracking, training modules, and notification services through a user-friendly interface.
 
 ---
 
 ## Features
 
-### Employee
-- User Registration and Login
-- Dashboard
+### Employee Module
+
+- Secure Login & Authentication
+- Employee Dashboard
 - Profile Management
-- Attendance Management
+- Attendance Tracking
 - Leave Application
-- Payroll View
+- Payroll Details
 - Performance Records
-- Training Records
+- Training Programs
 - Notifications
 
-### HR
-- HR Dashboard
+### HR Module
+
 - Employee Management
-- Leave Approval and Rejection
+- Attendance Monitoring
+- Leave Approval
 - Payroll Management
-- Performance Management
+- Performance Evaluation
 - Training Management
 - Notification Management
 
-### Administrator
-- Admin Dashboard
+### Admin Module
+
 - User Management
-- System Analytics
+- Role Management
+- System Administration
+- Dashboard Analytics
 
 ---
 
-## Technology Stack
+## Tech Stack
 
 ### Frontend
-- HTML5
-- CSS3
-- JavaScript (Vanilla)
+
+- React.js
+- CSS
+- JavaScript
+- Axios
 
 ### Backend
+
 - Node.js
 - Express.js
 
 ### Database
-- MongoDB Atlas
+
+- MongoDB
 - Mongoose
 
 ### Authentication
-- JSON Web Token (JWT)
-- bcrypt.js
+
+- JSON Web Tokens (JWT)
 
 ---
 
 ## Project Structure
 
 ```
-ESS-Portal/
+ESS-Portal
 │
-├── client/
-│   ├── assets/
-│   ├── css/
-│   ├── js/
-│   └── pages/
+├── client
+│   ├── src
+│   ├── public
+│   └── package.json
 │
-├── server/
-│   ├── config/
-│   ├── controllers/
-│   ├── middleware/
-│   ├── models/
-│   ├── routes/
-│   ├── uploads/
-│   └── server.js
+├── server
+│   ├── config
+│   ├── controllers
+│   ├── middleware
+│   ├── models
+│   ├── routes
+│   ├── utils
+│   ├── server.js
+│   └── package.json
 │
-├── package.json
-├── README.md
-└── .gitignore
+└── README.md
 ```
 
 ---
 
 ## Installation
 
-### Clone the Repository
+### Clone Repository
 
 ```bash
-git clone https://github.com/jennithk/ESS-Portal.git
+git clone <https://github.com/AP24110012047/ESS-portal.git>
 ```
 
-### Navigate to the Project
+### Client Setup
 
 ```bash
-cd ESS-Portal
-```
-
-### Install Dependencies
-
-#### Root
-
-```bash
+cd client
 npm install
+npm start
 ```
 
-#### Server
+### Server Setup
 
 ```bash
 cd server
 npm install
+npm start
 ```
 
 ---
 
 ## Environment Variables
 
-Create a `.env` file inside the `server` directory.
+Create a `.env` file inside the `server` folder.
+
+Example:
 
 ```env
 PORT=5000
-
-MONGODB_URI=YOUR_MONGODB_CONNECTION_STRING
-
-JWT_SECRET=YOUR_SECRET_KEY
+MONGODB_URI=your_mongodb_connection_string
+JWT_SECRET=your_jwt_secret
 ```
 
 ---
 
-## Running the Project
+## API Endpoints
 
-### Start the Server
-
-```bash
-cd server
-npm run dev
-```
-
-Server URL:
+### Authentication
 
 ```
-http://localhost:5000
+POST /api/auth/login
+POST /api/auth/register
+```
+
+### Employee
+
+```
+GET /api/employee
+PUT /api/employee
+```
+
+### Attendance
+
+```
+GET /api/attendance
+POST /api/attendance
+```
+
+### Leave
+
+```
+GET /api/leaves
+POST /api/leaves
+PUT /api/leaves/:id
+```
+
+### Payroll
+
+```
+GET /api/payroll
+```
+
+### Performance
+
+```
+GET /api/performance
+```
+
+### Training
+
+```
+GET /api/training
+```
+
+### Notifications
+
+```
+GET /api/notifications
 ```
 
 ---
 
-## Modules
+## Security Features
 
-- Authentication
-- Employee Dashboard
-- HR Dashboard
-- Admin Dashboard
-- Attendance Management
-- Leave Management
-- Payroll Management
-- Performance Management
-- Training Management
-- Notification Management
-- Analytics
-
----
-
-## User Roles
-
-| Role | Access |
-|------|--------|
-| Employee | Employee Portal |
-| HR | HR Portal |
-| Admin | Admin Portal |
+- JWT Authentication
+- Password Encryption
+- Protected Routes
+- Role-Based Authorization
+- Secure API Access
 
 ---
 
 ## Future Enhancements
 
+- QR Code Attendance
+- Biometric Integration
+- AI-Based Analytics
 - Email Notifications
-- Payroll PDF Generation
-- Employee Search and Filtering
-- Dashboard Charts and Analytics
-- Profile Picture Upload
-- Mobile Responsive Improvements
+- SMS Notifications
+- Mobile Application
+- Chatbot Support
+- Document Management
+- Multi-Organization Support
+
+---
+
+## Prerequisites
+
+- Node.js
+- npm
+- MongoDB
+- Git
+
+---
+
+## Getting Started
+
+1. Install Node.js.
+2. Install MongoDB or configure MongoDB Atlas.
+3. Configure the `.env` file.
+4. Install dependencies.
+5. Start the backend server.
+6. Start the frontend.
+7. Open the application in your browser.
 
 ---
 
 ## Author
 
-**Jennith Pranay Kaile**
-
-GitHub: https://github.com/jennithk
-
-LinkedIn: https://www.linkedin.com/in/jennith-pranay-kaile-595761320/
+**Chereddy Jyothsna Lahari**
 
 ---
 
 ## License
 
-This project was developed for educational and internship purposes only.
+This repository is intended for educational and learning purposes.
